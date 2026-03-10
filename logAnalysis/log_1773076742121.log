@@ -1,0 +1,10 @@
+[INFO] Application started
+[DEBUG] Loading configuration files
+[INFO] Configuration loaded successfully
+[DEBUG] Initializing database connection
+[ERROR] Database connection failed
+[INFO] Retrying database connection
+[DEBUG] Database retry attempt
+[INFO] Database connected successfully
+[ERROR] Failed to load user profile
+[INFO] Application running
